@@ -1197,5 +1197,27 @@
     "zones": 7,
     "run_min": 79,
     "date": "2026-12-11"
+  },
+  {
+    "system_name": "With 75 Psi",
+    "slug": "with-75-psi-heads-per-zone-calculator",
+    "title": "With 75 Psi Heads Per Zone, GPM & Pipe Size Calculator (2026)",
+    "description": "Calculate exact sprinkler heads per zone (3 heads @ 9.0 GPM), total solenoid zones (3 zones / 9 heads), 5-FPS 1-Inch Schedule 40 PVC sizing, and 70-min runtime for With 75 Psi.",
+    "heads_zn": 3,
+    "zn_gpm": 9.0,
+    "zones": 3,
+    "run_min": 70,
+    "date": "2026-12-12"
+  },
+  {
+    "system_name": "8,000 Sq Ft Lawn on 10 GPM Supply (Mid-Range Gear Rotors (2.0 GPM))",
+    "slug": "8000-sq-ft-lawn-on-10-gpm-supply-mid-range-gear-rotors-20-gpm-heads-per-zone-calculator",
+    "title": "8,000 Sq Ft Lawn on 10 GPM Supply (Mid-Range Gear Rotors (2.0 GPM)) Heads Per Zone, GPM & Pipe Size Calculator (2026)",
+    "description": "Calculate exact sprinkler heads per zone (3 heads @ 6.0 GPM), total solenoid zones (9 zones / 26 heads), 5-FPS 3/4-Inch Poly/PVC sizing, and 57-min runtime for 8,000 Sq Ft Lawn on 10 GPM Supply (Mid-Range Gear Rotors (2.0 GPM)).",
+    "heads_zn": 3,
+    "zn_gpm": 6.0,
+    "zones": 9,
+    "run_min": 57,
+    "date": "2026-12-12"
   }
 ]
