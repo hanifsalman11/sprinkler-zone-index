@@ -1329,5 +1329,16 @@
     "zones": 24,
     "run_min": 29,
     "date": "2026-12-18"
+  },
+  {
+    "system_name": "3,000 Sq Ft Lawn on 12 GPM Supply (Hunter PGP / Rain Bird 5000 Rotors (3.0 GPM))",
+    "slug": "3000-sq-ft-lawn-on-12-gpm-supply-hunter-pgp-rain-bird-5000-rotors-30-gpm-heads-per-zone-calculator",
+    "title": "3,000 Sq Ft Lawn on 12 GPM Supply (Hunter PGP / Rain Bird 5000 Rotors (3.0 GPM)) Heads Per Zone, GPM & Pipe Size Calculator (2026)",
+    "description": "Calculate exact sprinkler heads per zone (3 heads @ 9.0 GPM), total solenoid zones (2 zones / 6 heads), 5-FPS 1-Inch PVC/Poly sizing, and 79-min runtime for 3,000 Sq Ft Lawn on 12 GPM Supply (Hunter PGP / Rain Bird 5000 Rotors (3.0 GPM)).",
+    "heads_zn": 3,
+    "zn_gpm": 9.0,
+    "zones": 2,
+    "run_min": 79,
+    "date": "2026-12-18"
   }
 ]
