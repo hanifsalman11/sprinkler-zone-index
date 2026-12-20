@@ -1384,5 +1384,16 @@
     "zones": 3,
     "run_min": 79,
     "date": "2026-12-19"
+  },
+  {
+    "system_name": "4,500 Sq Ft Lawn on 12 GPM Supply (Mid-Range Gear Rotors (2.0 GPM))",
+    "slug": "4500-sq-ft-lawn-on-12-gpm-supply-mid-range-gear-rotors-20-gpm-heads-per-zone-calculator",
+    "title": "4,500 Sq Ft Lawn on 12 GPM Supply (Mid-Range Gear Rotors (2.0 GPM)) Heads Per Zone, GPM & Pipe Size Calculator (2026)",
+    "description": "Calculate exact sprinkler heads per zone (4 heads @ 8.0 GPM), total solenoid zones (4 zones / 15 heads), 5-FPS 1-Inch PVC/Poly sizing, and 57-min runtime for 4,500 Sq Ft Lawn on 12 GPM Supply (Mid-Range Gear Rotors (2.0 GPM)).",
+    "heads_zn": 4,
+    "zn_gpm": 8.0,
+    "zones": 4,
+    "run_min": 57,
+    "date": "2026-12-20"
   }
 ]
