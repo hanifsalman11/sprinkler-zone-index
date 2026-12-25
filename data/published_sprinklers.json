@@ -1538,5 +1538,16 @@
     "zones": 5,
     "run_min": 86,
     "date": "2026-12-25"
+  },
+  {
+    "system_name": "10,000 Sq Ft Lawn on 12 GPM Supply (Fixed Pop-Up Spray Heads (1.8 GPM))",
+    "slug": "10000-sq-ft-lawn-on-12-gpm-supply-fixed-pop-up-spray-heads-18-gpm-heads-per-zone-calculator",
+    "title": "10,000 Sq Ft Lawn on 12 GPM Supply (Fixed Pop-Up Spray Heads (1.8 GPM)) Heads Per Zone, GPM & Pipe Size Calculator (2026)",
+    "description": "Calculate exact sprinkler heads per zone (5 heads @ 9.0 GPM), total solenoid zones (14 zones / 69 heads), 5-FPS 1-Inch PVC/Poly sizing, and 29-min runtime for 10,000 Sq Ft Lawn on 12 GPM Supply (Fixed Pop-Up Spray Heads (1.8 GPM)).",
+    "heads_zn": 5,
+    "zn_gpm": 9.0,
+    "zones": 14,
+    "run_min": 29,
+    "date": "2026-12-25"
   }
 ]
