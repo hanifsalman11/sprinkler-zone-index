@@ -1571,5 +1571,16 @@
     "zones": 12,
     "run_min": 57,
     "date": "2026-12-26"
+  },
+  {
+    "system_name": "14,000 Sq Ft Lawn on 12 GPM Supply (High-Efficiency MP Rotators (0.8 GPM))",
+    "slug": "14000-sq-ft-lawn-on-12-gpm-supply-high-efficiency-mp-rotators-08-gpm-heads-per-zone-calculator",
+    "title": "14,000 Sq Ft Lawn on 12 GPM Supply (High-Efficiency MP Rotators (0.8 GPM)) Heads Per Zone, GPM & Pipe Size Calculator (2026)",
+    "description": "Calculate exact sprinkler heads per zone (11 heads @ 8.8 GPM), total solenoid zones (7 zones / 67 heads), 5-FPS 1-Inch PVC/Poly sizing, and 86-min runtime for 14,000 Sq Ft Lawn on 12 GPM Supply (High-Efficiency MP Rotators (0.8 GPM)).",
+    "heads_zn": 11,
+    "zn_gpm": 8.8,
+    "zones": 7,
+    "run_min": 86,
+    "date": "2026-12-26"
   }
 ]
